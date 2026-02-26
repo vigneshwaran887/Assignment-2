@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Web Development Workshop 2026</h1>
+        <p class="description">
+            Join us for an interactive workshop on modern web development technologies.
+            Learn HTML, CSS, and JavaScript from industry experts.
+        </p>
+        <hr>
+    </header>
+
+    <!-- Event Information Section -->
+    <section class="event-info">
+        <h2>Event Information</h2>
+        <ul>
+            <li><strong>Date:</strong> 10 March 2026</li>
+            <li><strong>Time:</strong> 10:00 AM – 4:00 PM</li>
+            <li><strong>Venue:</strong> pollachi college of arts and science </li>
+            <li><strong>Organizer:</strong> cs department </li>
+        </ul>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="form-container">
+        <form>
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label>Full Name:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Phone:</label>
+                <input type="text">
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Event Preferences</legend>
+
+                <label>Session:</label>
+                <select>
+                    <option>Morning</option>
+                    <option>Afternoon</option>
+                </select>
+
+                <label>Gender:</label>
+                <div class="inline">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+
+                <label>Skills:</label>
+                <div class="inline">
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript
+                </div>
+
+                <label>Upload ID:</label>
+                <input type="file">
+
+                <label>Comments:</label>
+                <textarea rows="4"></textarea>
+
+            </fieldset>
+
+            <div class="declaration">
+                <input type="checkbox" required>
+                I confirm that the above information is correct.
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+
+        </form>
+    </section>
+
+    <!-- Participants Table -->
+    <section class="participants">
+        <h2>Registered Participants</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Session</th>
+            </tr>
+            <tr>
+                <td>vigneshwaran</td>
+                <td>24nmcsvigneshwaran@gmail.com</td>
+                <td>Morning</td>
+            </tr>
+            <tr>
+                <td>barathi kannan </td>
+                <td>24nmcsbarathikannan@gmail.com</td>
+                <td>Afternoon</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact: vigneshwaran s | Help Desk: +91 7806877456 </p>
+        <p>&copy; 2026 cs department . All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+/* Global Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4e73df, #1cc88a);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Header */
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.description {
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Event Info */
+.event-info {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.event-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.event-info li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+.event-info li:hover {
+    background-color: #f2f2f2;
+}
+
+/* Form Container */
+.form-container {
+    background: white;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid #4e73df;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    background: #4e73df;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Inputs */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #1cc88a;
+    outline: none;
+}
+
+.inline input {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Declaration */
+.declaration {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Buttons */
+.buttons {
+    text-align: center;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #4e73df;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background-color: #2e59d9;
+}
+
+.reset {
+    background-color: #e74a3b;
+}
+
+.reset:hover {
+    background-color: #c0392b;
+}
+
+/* Table */
+.participants {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #4e73df;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #d1f0e0;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background: #343a40;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
